@@ -1,3 +1,6 @@
+> **This repository is no longer maintained.** It has been archived and receives no updates or security fixes.
+> Retired as part of Shopify's open source cleanup: https://cyber-code-red-oss-burndown.quick.shopify.io/
+
 # Go wrapper for SysV Message Queues
 
 [![Build Status](https://travis-ci.org/Shopify/sysv_mq.png)](https://travis-ci.org/Shopify/sysv_mq)
@@ -70,4 +73,3 @@ func main() {
 [overview]: http://man7.org/linux/man-pages/man7/svipc.7.html
 [rcvsnd]: http://man7.org/linux/man-pages/man2/msgrcv.2.html
 [godoc]: http://godoc.org/github.com/Shopify/sysv_mq
-
